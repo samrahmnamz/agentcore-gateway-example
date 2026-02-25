@@ -1,0 +1,35 @@
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files with local values
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Local policy engine artifacts
+**/policy_engine_id.txt
+**/policy_engine_arn.txt
+
+# Generated artifacts
+**/lambda.zip
+**/response.json
+*.zip
+*.tar.gz
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Editor/OS files
+.DS_Store
+.vscode/
+.idea/

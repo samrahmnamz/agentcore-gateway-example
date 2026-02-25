@@ -1,0 +1,2 @@
+aws_region         = "us-east-1"
+policy_engine_name = "agentcore-policy-engine"
